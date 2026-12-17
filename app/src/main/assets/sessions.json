@@ -1,0 +1,50 @@
+[
+  {
+    "id": "s1",
+    "taskId": "sql",
+    "startedAt": "2026-10-31T10:00:00",
+    "plannedMinutes": 25,
+    "actualMinutes": 25,
+    "distractions": 1,
+    "note": "Udało się powtórzyć łączenie tabel. Następnym razem: podzapytania.",
+    "userId": "demo",
+    "result": "COMPLETED",
+    "mode": "GENTLE"
+  },
+  {
+    "id": "s2",
+    "taskId": "notes",
+    "startedAt": "2026-10-31T14:30:00",
+    "plannedMinutes": 25,
+    "actualMinutes": 25,
+    "distractions": 1,
+    "note": "Powtórka notatek.",
+    "userId": "demo",
+    "result": "COMPLETED",
+    "mode": "GENTLE"
+  },
+  {
+    "id": "s3",
+    "taskId": "kotlin",
+    "startedAt": "2026-10-30T16:00:00",
+    "plannedMinutes": 25,
+    "actualMinutes": 25,
+    "distractions": 0,
+    "note": "Kolekcje i funkcje.",
+    "userId": "demo",
+    "result": "COMPLETED",
+    "mode": "GENTLE"
+  },
+  {
+    "id": "s4",
+    "taskId": "sql",
+    "startedAt": "2026-10-30T16:00:00",
+    "plannedMinutes": 25,
+    "actualMinutes": 25,
+    "distractions": 0,
+    "note": "Ćwiczenia SQL.",
+    "userId": "demo",
+    "result": "COMPLETED",
+    "mode": "GENTLE"
+  }
+]

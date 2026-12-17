@@ -1,0 +1,29 @@
+[
+  {
+    "id": "sql",
+    "userId": "demo",
+    "name": "Nauka SQL",
+    "description": "Powtórzyć JOIN, GROUP BY i zapytania zagnieżdżone.",
+    "defaultMinutes": 25,
+    "status": "ACTIVE",
+    "createdAt": "2026-10-28"
+  },
+  {
+    "id": "kotlin",
+    "userId": "demo",
+    "name": "Powtórka z Kotlina",
+    "description": "Funkcje, kolekcje i podstawy Compose.",
+    "defaultMinutes": 45,
+    "status": "TODO",
+    "createdAt": "2026-10-29"
+  },
+  {
+    "id": "notes",
+    "userId": "demo",
+    "name": "Czytanie notatek",
+    "description": "Przejrzeć notatki z technologii mobilnych.",
+    "defaultMinutes": 15,
+    "status": "DONE",
+    "createdAt": "2026-10-28"
+  }
+]
